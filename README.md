@@ -120,6 +120,7 @@ Leetcode daily problem Solving
 | [0075-sort-colors](https://github.com/Abhiraj2406/leetcode-/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Abhiraj2406/leetcode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Abhiraj2406/leetcode-/tree/master/0283-move-zeroes) |
+| [3983-subsequence-after-one-replacement](https://github.com/Abhiraj2406/leetcode-/tree/master/3983-subsequence-after-one-replacement) |
 ## Nim Game
 |  |
 | ------- |
@@ -198,6 +199,7 @@ Leetcode daily problem Solving
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Abhiraj2406/leetcode-/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Abhiraj2406/leetcode-/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Abhiraj2406/leetcode-/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/Abhiraj2406/leetcode-/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
